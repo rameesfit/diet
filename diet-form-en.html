@@ -108,9 +108,7 @@ function ok(){
 }
 document.getElementById("send").onclick=function(){
  if(!ok())return;
- var a=document.createElement("a");
- a.href="https://wa.me/91"+NO+"?text="+encodeURIComponent(build());
- a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
+ window.location.href="https://wa.me/91"+NO+"?text="+encodeURIComponent(build());
 };
 document.getElementById("copy").onclick=function(){
  if(!ok())return;
